@@ -1,0 +1,17 @@
+Degisim_Turu,B/LB,Conflicting,P/LP,Unknown,VUS
+3' UTR,20,3,0,0,15
+5' UTR,15,9,0,0,27
+Belirlenemedi,12,3,110,3,34
+Deletion,5,21,7,1,194
+Delins,2,7,74,0,41
+Duplication,0,0,0,0,17
+Frameshift,21,16,3727,14,31
+Insertion,1,2,215,1,24
+Intron,1439,156,42,10,244
+Missense,741,5395,124,12,3598
+Multiple consequences,18,3,16,0,12
+Nonsense,9,13,1121,1,7
+Splice site,3,9,304,2,34
+Start codon variant,0,0,6,0,0
+Stop lost,0,0,0,0,1
+Synonymous,3573,113,7,0,37
