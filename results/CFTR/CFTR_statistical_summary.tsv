@@ -1,0 +1,20 @@
+Category	Count	Percentage
+Total cleaned variants	3788	100.0
+Missense	1662	43.88
+Synonymous	707	18.66
+Frameshift	359	9.48
+Nonsense	235	6.2
+Other variant types	825	21.78
+VUS	1571	41.47
+Benign / Likely Benign	1029	27.16
+Pathogenic / Likely Pathogenic	883	23.31
+Conflicting classifications	232	6.12
+Other clinical classifications	73	1.93
+0 stars	216	5.7
+1 star	2188	57.76
+2 stars	1153	30.44
+3 stars	221	5.83
+4 stars	10	0.26
+Verified	1859	49.08
+Manual review required	1222	32.26
+Protein format needs review	707	18.66
